@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = 'alfaVis'
+version = '0.1'
+readme = 'README.md'
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy","matplotlib", "pypalettes"]
+
+[tool.setuptools]
+py-modules = ["alfaVis"]

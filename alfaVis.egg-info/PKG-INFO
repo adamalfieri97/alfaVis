@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: alfaVis
+Version: 0.1
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+License-File: LICENSE.txt
+Requires-Dist: numpy
+Requires-Dist: scipy
+Requires-Dist: matplotlib
+Requires-Dist: pypalettes
+Dynamic: license-file
+
+# alfaVis: Adam Alfieri's python plotting code
+## Used in the packages Eos, Dante, and PL_Analysis

@@ -1,0 +1,9 @@
+LICENSE.txt
+README.md
+alfaVis.py
+pyproject.toml
+alfaVis.egg-info/PKG-INFO
+alfaVis.egg-info/SOURCES.txt
+alfaVis.egg-info/dependency_links.txt
+alfaVis.egg-info/requires.txt
+alfaVis.egg-info/top_level.txt
